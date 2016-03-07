@@ -13,22 +13,22 @@
 - MP = MarcoPolo
 
 ### Classmates
-
-### Clubmates
 - Ame = Amelia
 - Cap = Capsairin
 - Chz = Chezz
 - Chun = chun
-- Corn = cornsplosion
 - Dal = Dalliance
 - Esp = Espoir
-- Zer = headphonezero
-
-- Katz = -KatZayY-
 - Lake = lakepower
+- Oxd = Oxide
+- Dan = -trueDan-
+
+### Clubmates
+- Corn = cornsplosion
+- Zer = headphonezero
+- Katz = -KatZayY-
 - Mel = -melodii-
 - Moc = mochaw1ngz
-- Oxd = Oxide
 - Phi = PhiPhi
 - Shg = Shigure
-- Dan = -trueDan-
+
