@@ -9,7 +9,7 @@
 - Zer = headphonezero
 - Mig = **HeyMiggy [Reddit mods]**
 - Rin = **HoshiRin-chan [Reddit mods]**
-- **Ins = Insti (our protagonist :heart:)**
+- Ins = Insti (our protagonist :heart:)
 - Katz = -KatZayY-
 - Lake = lakepower
 - Lnk = _link2110 [Chat mods]_
