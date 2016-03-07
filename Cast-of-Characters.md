@@ -8,7 +8,7 @@
 - UEF = UltimateEpicFailz
 - Xaf = Xaftz
 
-### Class Council (Chat Mods)
+### Club Council (Chat Mods)
 - Lnk = link2110
 - MP = MarcoPolo
 
