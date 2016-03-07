@@ -1,4 +1,4 @@
-- Ins = Insti (our protagonist :heart:)
+- **Ins = Insti (our protagonist :heart:)**
 
 ### Student Council (Reddit Mods)
 - Ahri = Ahrigateaux
