@@ -1,6 +1,6 @@
 - Ins = Insti (our protagonist :heart:)
 
-## Student Council (Reddit Mods)
+### Student Council (Reddit Mods)
 - Ahri = Ahrigateaux
 - Mig = HeyMiggy
 - Rin = HoshiRin-chan
@@ -8,13 +8,13 @@
 - UEF = UltimateEpicFailz
 - Xaf = Xaftz
 
-## Class Council (Chat Mods)
+### Class Council (Chat Mods)
 - Lnk = link2110
 - MP = MarcoPolo
 
-## Classmates
+### Classmates
 
-## Clubmates
+### Clubmates
 - Ame = Amelia
 - Cap = Capsairin
 - Chz = Chezz
