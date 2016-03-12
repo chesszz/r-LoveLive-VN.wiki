@@ -9,13 +9,12 @@
 - Xaf = Xaftz
 
 ### Club Council (Chat Mods)
-- Lnk = link2110
+- Lnk = link2110 -- Making Bots
 - MP = MarcoPolo
 
 ### Classmates
 - Ame = Amelia
 - Cap = Capsairin
-- Chz = Chezz
 - Chun = chun
 - Dal = Dalliance
 - Esp = Espoir
@@ -24,11 +23,12 @@
 - Dan = -trueDan-
 
 ### Clubmates
-- Corn = cornsplosion
-- Zer = headphonezero
+- Chz = Chezz -- MemeBot
+- Corn = cornsplosion -- Centipede
+- Zer = headphonezero -- Drawing stuffs
 - Katz = -KatZayY-
 - Mel = -melodii-
-- Moc = mochaw1ngz
+- Moc = mochaw1ngz -- Crash
 - Phi = PhiPhi
-- Shg = Shigure
+- Shg = Shigure -- Twitch
 
